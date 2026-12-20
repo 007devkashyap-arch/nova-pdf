@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#7567E8" />
+    <meta name="description" content="NOVA PDF — privacy-first, offline PDF editor. Edit the original text inside your PDFs. Files never leave your device." />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>NOVA PDF — Edit the text inside any PDF</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var t = localStorage.getItem('nova-pdf-theme') || 'system';
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-aPy7ygRP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CD7s-Ezc.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+    <noscript>NOVA PDF needs JavaScript to run. Everything stays on your device.</noscript>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+# Netlify and Cloudflare Pages read this file; Vercel uses vercel.json; GitHub Pages cannot set headers (the app works without them).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# the service worker, the shell and the manifest must always be revalidated so updates reach users
+/sw.js
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+/offline-manifest.json
+  Cache-Control: no-cache
+
+# hashed build output never changes
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
